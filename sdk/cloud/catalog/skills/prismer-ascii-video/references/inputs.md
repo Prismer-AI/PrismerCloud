@@ -338,26 +338,26 @@ ElevenLabs has ~20 built-in voices. Use multiple voices for variety across quote
 
 ```python
 VOICE_POOL = [
-    ("JBFqnCBsd6RMkjVDRZzb", "George"),
-    ("nPczCjzI2devNBz1zQrb", "Brian"),
-    ("pqHfZKP75CvOlQylNhV4", "Bill"),
-    ("CwhRBWXzGAHq8TQ4Fs17", "Roger"),
-    ("cjVigY5qzO86Huf0OWal", "Eric"),
-    ("onwK4e9ZLuTAKqWW03F9", "Daniel"),
-    ("IKne3meq5aSn9XLyUdCD", "Charlie"),
-    ("iP95p4xoKVk53GoZ742B", "Chris"),
-    ("bIHbv24MWmeRgasZH58o", "Will"),
-    ("TX3LPaxmHKxFdv7VOQHJ", "Liam"),
-    ("SAz9YHcvj6GT2YYXdXww", "River"),
-    ("EXAVITQu4vr4xnSDxMaL", "Sarah"),
-    ("Xb7hH8MSUJpSbSDYk0k2", "Alice"),
-    ("pFZP5JQG7iQjIQuC4Bku", "Lily"),
-    ("XrExE9yKIg1WjnnlVkGX", "Matilda"),
-    ("FGY2WhTYpPnrIDTdsKH5", "Laura"),
-    ("SOYHLrjzK2X1ezoPC6cr", "Harry"),
+    ("6WwXjDDEMyNmFG95zycZ", "Eldrin"),    # official replacement for George
+    ("8dEUmyPMdDdK91vboYih", "Sawyer"),    # official replacement for Brian
+    ("FrS6cKLB1wg4WYgPa9GW", "Wyatt"),     # official replacement for Bill
+    ("gOupLcAkjEnguROwi4oS", "Darian"),    # official replacement for Roger
+    ("l7kNoIfnJKPg7779LI2t", "Eddie"),     # official replacement for Eric
+    ("fnYMz3F5gMEDGMWcH1ex", "Finley"),    # official replacement for Daniel
+    ("jSuBIjxMKhqIfb0wCK1F", "Baxter"),    # official replacement for Charlie
+    ("AaOhDHYJ1XLZk74lXhdE", "Caleb"),     # official replacement for Chris
+    ("7QN34D2r3hCNwbOYIeK0", "Warren"),    # official replacement for Will
+    ("ktkP7Nsj67dw2zcplQYt", "Lawrence"),  # official replacement for Liam
+    ("dvbL7qkNGZY1IqPGZAjM", "Elowen"),    # official replacement for River
+    ("OZ0L6eISlOejga3XjDFt", "Talia"),     # official replacement for Sarah
+    ("BFd5oBc2DDna33pSi4Gf", "Alicia"),    # official replacement for Alice
+    ("22N9cF8z0o7y23njdyaY", "Florence"),  # official replacement for Lily
+    ("QtY3JBOUKEB5xzrRfOKc", "Maisie"),    # official replacement for Matilda
+    ("WQP7cQUF5aAS6Axh5yaa", "Elara"),     # official replacement for Laura
+    ("10NkTYmU7tSz3Kkl3Lex", "Kaelen"),    # official replacement for Harry
     ("hpp4J3VqNfWAUOO0d1Us", "Bella"),
-    ("N2lVS1w4EtoT3dr4eOWO", "Callum"),
-    ("cgSgspJ2msm6clMCkdW9", "Jessica"),
+    ("fs2OqxduwXgp9foh2xjK", "Callum"),    # official replacement for legacy Callum
+    ("g7LVvkPWALzPxOQbF6OE", "Jade"),      # official replacement for Jessica
     ("pNInz6obpgDQGcFmaJgB", "Adam"),
 ]
 ```
